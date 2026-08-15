@@ -183,121 +183,56 @@ struct WidgetView: View {
 
     // MARK: - Information
 
-    private var information: some View {
+        private var information: some View {
 
-        VStack(
-            alignment: .leading,
-            spacing: 0
-        ) {
-
-            HStack {
-
-                Text("NOW PLAYING")
-                    .font(
-                        .system(
-                            size: 10,
-                            weight: .medium
-                        )
-                    )
-                    .tracking(0.6)
-
+            VStack(
+                alignment: .leading,
+                spacing: 0
+            ) {
 
                 Spacer()
 
 
-                Image(
-                    systemName:
-                        player.track.isPlaying
-                        ? "waveform"
-                        : "pause.fill"
+                Text(
+                    player.track.title
                 )
                 .font(
                     .system(
-                        size: 15,
-                        weight: .semibold
+                        size: 20,
+                        weight: .bold
                     )
                 )
-                .foregroundStyle(
-                    Color.white.opacity(0.78)
-                )
-            }
-
-
-            Spacer()
-
-
-            Text(
-                player.track.title
-            )
-            .font(
-                .system(
-                    size: 20,
-                    weight: .bold
-                )
-            )
-            .foregroundStyle(.white)
-            .lineLimit(2)
-            .minimumScaleFactor(0.70)
-
-
-            Text(
-                player.track.artist
-            )
-            .font(
-                .system(
-                    size: 14,
-                    weight: .regular
-                )
-            )
-            .foregroundStyle(
-                Color.white.opacity(0.72)
-            )
-            .lineLimit(1)
-            .truncationMode(.tail)
-            .padding(.top, 2)
-
-
-            Spacer()
-
-
-            HStack(spacing: 5) {
-
-                Image(
-                    systemName:
-                        "cloud.fill"
-                )
-                .font(
-                    .system(
-                        size: 10,
-                        weight: .semibold
-                    )
-                )
+                .foregroundStyle(.white)
+                .lineLimit(2)
+                .minimumScaleFactor(0.70)
 
 
                 Text(
-                    player.track.isPlaying
-                    ? "SOUNDCLOUD"
-                    : "PAUSED"
+                    player.track.artist
                 )
                 .font(
                     .system(
-                        size: 9,
-                        weight: .semibold
+                        size: 14,
+                        weight: .regular
                     )
                 )
-                .tracking(0.8)
+                .foregroundStyle(
+                    Color.white.opacity(0.72)
+                )
+                .lineLimit(1)
+                .truncationMode(.tail)
+                .padding(.top, 2)
+
+
+                Spacer()
             }
-            .foregroundStyle(
-                Color.white.opacity(0.55)
+
+            .frame(
+                maxWidth: .infinity,
+                maxHeight: .infinity,
+                alignment: .leading
             )
         }
-
-        .frame(
-            maxWidth: .infinity,
-            maxHeight: .infinity,
-            alignment: .leading
-        )
-    }
 
 
     // MARK: - Helpers
