@@ -1,5 +1,6 @@
 NNP/NukoNowPlaying
 
+LLMを使っています
 このアプリの使用で何かあっても責任は負いません
 最低限1.2.と2.2.と3.を読めば動きます
 動かなかったら他を読んでください
@@ -49,7 +50,7 @@ NNP/NukoNowPlaying
 ･CORS / Private Network Access に対応するヘッダーを出力
 
 2.3.2.フローティング表示 (AppDelegate.swift / WidgetView.swift):
-･透明なウィンドウ、常に前面表示（.floating）、全Space（デスクトップ）共有など表示面
+･透明なウィンドウ、常に前面表示（.floating）など表示面
 ･Dockアイコン非表示（.accessory アプリとしてバックグラウンド動作）
 ･背景ドラッグで移動可能
 ･アスペクト比 8:3 で拡大拡小
